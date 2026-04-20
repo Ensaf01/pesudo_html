@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>psseudo elements</title>
+    <style>
+        h3::after{
+            content:'.pdf';
+            color: blue;
+            font-size: 30px;
+            background-color: yellow;
+
+        }
+        h3::before{
+            content: 'start: ';
+            color: red;
+        }
+        p::first-letter{
+            font-size: 2em;
+        }
+        p::first-line{
+            background-color: aqua;
+        }
+        ::selection{
+            background-color: rgb(220, 14, 168);
+        }
+    </style>
+</head>
+<body>
+    <h3>heading-1</h3>
+    <h3>heading-2</h3>
+    <h3>heading-3</h3>
+    <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Impedit perspiciatis accusamus quia unde harum quasi voluptatum earum in. Labore, odit.</p>
+    <p>Non earum dolorem beatae iusto voluptates, alias rerum natus dolore exercitationem officiis? Ipsam libero natus praesentium quisquam magnam quidem! Eaque?</p>
+    <p>Iure odio nihil, atque fuga sit ducimus. Soluta amet dolorem debitis officiis tempore dolores omnis inventore! Distinctio odit nostrum dolore?</p>
+</body>
+</html>
